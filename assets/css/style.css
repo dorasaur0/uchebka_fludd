@@ -1,0 +1,803 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Inter';
+}
+
+@font-face {
+    font-family: 'Floripa';
+    src: url('../media/fonts/Floripa.ttf');
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../media/fonts/Inter-VariableFont_opsz\,wght.ttf');
+}
+
+@font-face {
+    font-family: 'Avacad';
+    src: url('../media/fonts/AfacadFlux[slnt\,wght].ttf');
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+.banner {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    background-color: #FB045C;
+    align-items: center;
+    overflow: visible;
+}
+
+.banner-img {
+    height: 72%;
+    position: absolute;
+    right: -2.6%;
+    bottom: 21%;
+    transform: scaleX(-1);
+}
+
+.banner-img-2 {
+    height: 76%;
+    position: absolute;
+    left: 0;
+    bottom: -8vh;
+    z-index: 100;
+}
+
+.banner-circle {
+    position: absolute;
+    top: 3vh;
+    right: 3vw;
+    width: 6vw;
+    animation: rotateCircle 10s linear infinite;
+}
+
+.banner-circle-2 {
+    position: absolute;
+    width: 10vw;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%, 50%) rotate(0deg);
+    z-index: 101;
+    transition: transform 0.1s linear;
+}
+
+@keyframes rotateCircle {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.sticker-1 {
+    width: 17vw;
+    position: absolute;
+    top: 35%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+.sticker-2 {
+    width: 6vw;
+    position: absolute;
+    bottom: 9%;
+    left: 60%;
+    z-index: 0;
+}
+
+.sticker-3 {
+    width: 6vw;
+    position: absolute;
+    top: 10%;
+    left: 69%;
+    z-index: 0;
+    animation: shakeSticker 1s ease-in-out infinite;
+    /* без scaleX(-1) */
+}
+
+.sticker-4 {
+    width: 6vw;
+    position: absolute;
+    top: 12%;
+    left: 62%;
+    z-index: 0;
+    animation: shakeStickerMirror 1s ease-in-out infinite;
+    /* с scaleX(-1) */
+}
+
+@keyframes shakeSticker {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+
+    10% {
+        transform: translate(-1%, 0.5%) rotate(-1deg);
+    }
+
+    20% {
+        transform: translate(1%, -0.5%) rotate(1deg);
+    }
+
+    30% {
+        transform: translate(-0.5%, 1%) rotate(-0.5deg);
+    }
+
+    40% {
+        transform: translate(0.5%, -1%) rotate(0.5deg);
+    }
+
+    50% {
+        transform: translate(-0.5%, 0.5%) rotate(-0.5deg);
+    }
+
+    60% {
+        transform: translate(0.5%, -0.5%) rotate(0.5deg);
+    }
+
+    70% {
+        transform: translate(-1%, 1%) rotate(-1deg);
+    }
+
+    80% {
+        transform: translate(1%, -1%) rotate(1deg);
+    }
+
+    90% {
+        transform: translate(-0.5%, 0.5%) rotate(-0.5deg);
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+}
+
+@keyframes shakeStickerMirror {
+    0% {
+        transform: translate(0, 0) rotate(0deg) scaleX(-1);
+    }
+
+    10% {
+        transform: translate(-1%, 0.5%) rotate(-1deg) scaleX(-1);
+    }
+
+    20% {
+        transform: translate(1%, -0.5%) rotate(1deg) scaleX(-1);
+    }
+
+    30% {
+        transform: translate(-0.5%, 1%) rotate(-0.5deg) scaleX(-1);
+    }
+
+    40% {
+        transform: translate(0.5%, -1%) rotate(0.5deg) scaleX(-1);
+    }
+
+    50% {
+        transform: translate(-0.5%, 0.5%) rotate(-0.5deg) scaleX(-1);
+    }
+
+    60% {
+        transform: translate(0.5%, -0.5%) rotate(0.5deg) scaleX(-1);
+    }
+
+    70% {
+        transform: translate(-1%, 1%) rotate(-1deg) scaleX(-1);
+    }
+
+    80% {
+        transform: translate(1%, -1%) rotate(1deg) scaleX(-1);
+    }
+
+    90% {
+        transform: translate(-0.5%, 0.5%) rotate(-0.5deg) scaleX(-1);
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(0deg) scaleX(-1);
+    }
+}
+
+
+
+.top,
+.mid,
+.bot {
+    font-family: 'Inter';
+    font-weight: 900;
+    color: #FFD700;
+    text-transform: uppercase;
+    letter-spacing: 0.37vw;
+    z-index: 2;
+    position: absolute;
+    font-size: 10vw;
+    display: inline-block;
+    line-height: 1;
+}
+
+.top {
+    top: 0;
+    left: 0;
+    font-size: 15vw;
+}
+
+.mid {
+    top: 50%;
+    left: 60%;
+    font-size: 14vw;
+    transform: translate(-50%, -50%);
+}
+
+.bot {
+    bottom: -2%;
+    right: 5%;
+    font-size: 13vw;
+}
+
+.banner-desc {
+    position: absolute;
+    top: 62%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #FFD700;
+    font-weight: 600;
+    width: 40vw;
+    font-size: 1.2vw;
+    text-align: justify;
+}
+
+.banner-desc span {
+    background-color: #FFD700;
+    color: #FB045C;
+    font-size: 1.4vw;
+    font-weight: 800;
+}
+
+.childhood {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    background-color: #FFD700;
+    align-items: center;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.banner-fon-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-family: 'Inter';
+    transform-origin: center center;
+    transform: translate(-50%, -50%) scale(1);
+    font-weight: 700;
+    color: #FB045C;
+    opacity: 0.08;
+    white-space: nowrap;
+    user-select: none;
+    pointer-events: none;
+    line-height: 1;
+    font-size: 10vw;
+    letter-spacing: 0.05em;
+    z-index: 0;
+}
+
+.ch-circle {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 21vh;
+    height: 21vh;
+    background-color: #FB045C;
+    border-radius: 50%;
+}
+
+.ch-circle-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    width: 21vh;
+    height: 21vh;
+    background-color: #FB045C;
+    border-radius: 50%;
+    z-index: 100;
+}
+
+.bdc-banner {
+    position: absolute;
+    left: 7%;
+    top: 13vh;
+    width: 28vw;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+.scroll-text-top,
+.scroll-text-top-2,
+.scroll-text-bottom-2,
+.scroll-text-bottom {
+    position: absolute;
+    left: 37%;
+    font-size: 8vw;
+    color: #FB045C;
+    font-weight: 900;
+    top: 9%;
+    text-transform: uppercase;
+    font-family: 'Inter';
+    transform: scaleX(1.2);
+    transform-origin: left;
+}
+
+.scroll-text-top-2,
+.scroll-text-bottom-2 {
+    left: 70%;
+}
+
+.scroll-text-bottom,
+.scroll-text-bottom-2 {
+    top: 23%;
+}
+
+.ch-desc {
+    background-color: #FB045C;
+    color: #FFD700;
+    padding: 14.5px;
+    position: absolute;
+    left: 37.3%;
+    top: 45%;
+    width: 60vw;
+    font-size: 1.83vw;
+    font-weight: 600;
+}
+
+.ch-desc span {
+    background-color: #FFD700;
+    color: #FB045C;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.text-listaetsa {
+    position: relative;
+    width: 100vw;
+    overflow: hidden;
+    background-color: black;
+    color: white;
+    font-size: 8vw;
+    font-weight: 900;
+    text-transform: uppercase;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.text-listaetsa .marquee-inner {
+    display: flex;
+    width: max-content;
+    animation: marqueeMove 20s linear infinite;
+}
+
+.text-listaetsa span {
+    display: inline-block;
+    padding-right: 5vw;
+}
+
+@keyframes marqueeMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+.cloud-1 {
+    position: absolute;
+    left: -27vw;
+    bottom: -55vh;
+    z-index: 100;
+    width: 150vw;
+    height: 100vh;
+    opacity: 0.5;
+    user-select: none;
+    pointer-events: none;
+}
+
+.digital {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    background-color: #000000;
+    align-items: center;
+    z-index: 1;
+    overflow: visible;
+}
+
+.dig-fon {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 90vh;
+    user-select: none;
+    pointer-events: none;
+}
+
+.dg-title {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 14vw;
+    font-weight: 900;
+    color: #b1025c;
+    letter-spacing: 0.2vw;
+    line-height: 0.75;
+    text-transform: uppercase;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.dg-title-2 {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    font-size: 14vw;
+    font-weight: 900;
+    color: #b1025c;
+    letter-spacing: 0.2vw;
+    line-height: 0.75;
+    text-transform: uppercase;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.dg-title-3 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    font-size: 14vw;
+    font-weight: 900;
+    color: #b1025c;
+    letter-spacing: 0.2vw;
+    line-height: 0.75;
+    text-transform: uppercase;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.dg-title-2,
+.dg-title-3 {
+    opacity: 0;
+}
+
+.dg-tracklist {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 10vw;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    width: 45vw;
+}
+
+.dg-track {
+    width: 100%;
+    background-color: #b1025c;
+    text-transform: uppercase;
+    color: black;
+    font-weight: bold;
+    padding: 1vh 2vh;
+    font-size: 8vh;
+    font-family: 'Montserrat';
+    opacity: 0;
+}
+
+.dg-desc {
+    width: 45vw;
+    left: 10vw;
+    background-color: #b1025c;
+    padding: 2vh;
+    font-size: 5.7vh;
+    text-align: justify;
+    position: absolute;
+    text-transform: uppercase;
+    font-weight: 800;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 81vh;
+    opacity: 0;
+}
+
+.dg-desc span {
+    font-weight: 900;
+    font-size: 6.1vh !important;
+}
+
+.concerts {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 5vh;
+}
+
+.concerts-wrapper {
+    display: flex;
+    height: 100%;
+    width: 300vw;
+    transition: transform 0.5s ease;
+}
+
+.concert-slide {
+    flex: 0 0 100vw;
+    height: 100vh;
+    position: relative;
+    background-color: black;
+    color: white;
+}
+
+.concert-title,
+.concert-title-2,
+.concert-title-3 {
+    font-size: 5vw;
+    font-weight: 900;
+    color: black;
+    background-color: white;
+    position: absolute;
+    top: 10vh;
+    left: 10vh;
+    padding: 0 10px;
+    line-height: 0.9;
+}
+
+.concert-title-2 {
+    top: 22vh;
+    left: 60vh;
+}
+
+.concert-title-3 {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90vw;
+    text-align: center;
+    padding: 5px 10px;
+    line-height: 1;
+    top: 5vh;
+}
+
+
+.concert-desc,
+.concert-desc-2 {
+    font-size: 2.3vw;
+    font-weight: 900;
+    color: black;
+    background-color: white;
+    position: absolute;
+    bottom: 20vh;
+    left: 10vh;
+    padding: 0.5vw 1vw;
+    line-height: 1;
+    text-transform: uppercase;
+    width: 50vw;
+    text-align: justify;
+}
+
+.concert-desc-2 {
+    width: 90vw;
+    bottom: 60vh;
+}
+
+.concert-img-3 {
+    position: absolute;
+    height: 56vh;
+    width: 70vw;
+    bottom: 2vh;
+    background: url(../media/images/concerts/slide-2.jpg) center/cover;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.concert-img-4 {
+    height: 45vh;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 5vh;
+    width: 90vw;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.concert-img-4 img {
+    height: 100%;
+}
+
+.concert-img-1 {
+    position: absolute;
+    top: 50%;
+    right: 7vw;
+    height: 80vh;
+    width: 30vw;
+    transform: translateY(-50%);
+    background: url(../media/images/concerts/slide-1-fon.png) center/cover;
+}
+
+@keyframes slideInFromTop {
+    0% {
+        transform: translate(-50%, -150%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translate(-50%, 0);
+        opacity: 1;
+    }
+}
+
+.concert-img-2 {
+    position: absolute;
+    top: 0;
+    height: 50vh;
+    left: 50%;
+    transform: translate(-50%, -150%);
+    opacity: 0;
+    transition: transform 1.5s ease, opacity 1.5s ease;
+}
+
+
+/* Скрытое состояние до анимации */
+.concert-img-2.hidden {
+    opacity: 0;
+    transform: translate(-50%, -150%);
+}
+
+/* Активная анимация */
+.concert-img-2.animate {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+
+
+.footer {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    background: url(../media/images/footer/fon.png) center/cover;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* --- Картинка --- */
+.footer img {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -150%);
+    /* изначально выше контейнера */
+    height: 90vh;
+    top: 6vh;
+    pointer-events: none;
+    user-select: none;
+    opacity: 0;
+    transition: transform 2s cubic-bezier(0.25, 0.1, 0.25, 1), opacity 2s ease-in-out;
+}
+
+/* --- Текст --- */
+.f-title,
+.f-name-1,
+.f-name-2,
+.f-name-3,
+.f-name-4 {
+    position: absolute;
+    color: white;
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 0.85;
+}
+
+.f-title {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 7vw;
+}
+
+.f-name-1,
+.f-name-2,
+.f-name-3,
+.f-name-4 {
+    font-size: 6vw;
+}
+
+.f-name-1,
+.f-name-2 {
+    left: 3vw;
+}
+
+.f-name-3,
+.f-name-4 {
+    right: 3vw;
+}
+
+.f-name-1,
+.f-name-3 {
+    top: 20vh;
+}
+
+.f-name-2,
+.f-name-4 {
+    top: 35vh;
+}
+
+/* --- Анимации при активации --- */
+.footer.animate .f-title {
+    animation: flyUp 2s forwards ease-in-out;
+}
+
+.footer.animate .f-name-1,
+.footer.animate .f-name-2 {
+    animation: flyLeft 2s forwards ease-in-out;
+}
+
+.footer.animate .f-name-3,
+.footer.animate .f-name-4 {
+    animation: flyRight 2s forwards ease-in-out;
+}
+
+.footer.animate img {
+    transform: translate(-50%, 0);
+    opacity: 1;
+    animation: levitate 5s ease-in-out infinite alternate 2s;
+    /* задержка, чтобы не начинала дергаться */
+}
+
+/* --- Keyframes --- */
+@keyframes flyUp {
+    to {
+        transform: translate(-50%, -200%);
+        opacity: 0;
+    }
+}
+
+@keyframes flyLeft {
+    to {
+        transform: translateX(-200%);
+        opacity: 0;
+    }
+}
+
+@keyframes flyRight {
+    to {
+        transform: translateX(200%);
+        opacity: 0;
+    }
+}
+
+/* Мягкая левитация */
+@keyframes levitate {
+    0% {
+        transform: translate(-50%, 0);
+    }
+
+    50% {
+        transform: translate(-50%, -3vh);
+    }
+
+    100% {
+        transform: translate(-50%, 0);
+    }
+}
